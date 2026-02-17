@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.angular/
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.swp
+*.swo
